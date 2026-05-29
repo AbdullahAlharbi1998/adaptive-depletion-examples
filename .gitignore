@@ -1,0 +1,8 @@
+*.pdf
+*.xml
+*.h5
+*.out
+*.csv
+*.npy
+__pycache__/
+*.pyc
